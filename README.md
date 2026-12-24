@@ -36,4 +36,15 @@ Fase de preparación técnica y organización del entorno de desarrollo.
 
 7. Criterio de funcionamiento
 
-El sistema podrá proponer registros y operaciones contables, pero la aprobación final corresponderá siempre al responsable contable.
+El sistema podrá proponer registros y operaciones contables, pero la aprobación final corresponderá siempre al responsable contable. 
+Criterios de desarrollo del sistema
+
+El desarrollo de Automatización Contable seguirá estos criterios:
+
+1. Mantener una estructura organizada y modular.
+2. Priorizar la exactitud de los registros contables.
+3. Validar que el total del Debe sea igual al total del Haber.
+4. Conservar la trazabilidad de las operaciones.
+5. Permitir la revisión y aprobación humana de las propuestas contables.
+6. Mantener la documentación técnica actualizada.
+7. Proteger la información financiera y los datos de los clientes.
